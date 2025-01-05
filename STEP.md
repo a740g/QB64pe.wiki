@@ -21,7 +21,7 @@ Stepping down 2 in a FOR counter loop.
 
 ```vb
 
-FOR...NEXT i = 10 TO 0 STEP -2
+FOR i = 10 TO 0 STEP -2
   PRINT i;
 NEXT 
 
